@@ -56,33 +56,4 @@
                 <param name="Помощь с трудоустройством">Нет</param>
             </offer>
 
-            <offer id="4" available="true">
-                <name>Бесплатный курс по дизайну с нуля + навыки работы с ИИ</name>
-                <url>https://easystudy.pro/courses/free/webdesign?utm_source=habr_courses&amp;utm_medium=cpc&amp;utm_campaign=free</url>
-                <picture>https://static.tildacdn.com/tild3266-3365-4239-b731-303339356664/EasyStudy_habr_banne.png</picture>
-                <price>0</price>
-                <oldprice>0</oldprice>
-                <currencyId>RUB</currencyId>
-                <specialization>Дизайн и контент</specialization>
-                <param name="Дата начала">В любой момент</param>
-                <duration unit="day">3</duration>
-                <skills>
-                    <skill id="2">Tilda</skill>
-                    <skill id="5">Веб-дизайн</skill>
-                    <skill id="6">UX/UI дизайн</skill>
-                    <skill id="20">Инфографика</skill>
-                    <skill id="21">Лендинги</skill>
-                    <skill id="23">Адаптивный дизайн</skill>
-                    <skill id="24">Верстка лендингов</skill>
-                    <skill id="49">Дизайн карточек для маркетплейсов</skill>
-                </skills>
-                <description>Освойте веб-дизайн и работу с ИИ. На курсе вы научитесь создавать современные сайты и интерфейсы, соберёте сильное портфолио и сможете выйти на доход от 50 000 руб. при активной работе с заказами.</description>
-                <param name="Оплата в рассрочку">Нет</param>
-                <param name="Формат занятий">online</param>
-                <target>Освоить с нуля</target>
-                <param name="Выдаётся сертификат">Да</param>
-                <param name="Помощь с трудоустройством">Нет</param>
-            </offer>
-        </offers>
-    </shop>
-</yml_catalog>
+        
